@@ -1,7 +1,5 @@
 # FundMyPitch: A Blockchain Powered Platform
 
-**Repository:** [github.com/deeptiagrawal19/FundMyPitch-A-Blockchain-Powered-Platform](https://github.com/deeptiagrawal19/FundMyPitch-A-Blockchain-Powered-Platform)
-
 A Web3 crowdfunding application inspired by Kickstarter. Campaign creators publish projects on chain, backers contribute native coin during a fixed window, and the contract enforces either creator payouts or contributor refunds depending on each campaign’s rules.
 
 ## Purpose
