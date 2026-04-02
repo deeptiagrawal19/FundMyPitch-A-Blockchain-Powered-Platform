@@ -88,12 +88,3 @@ flowchart TB
 3. Deploy or reuse a Fuji deployment of `crowdfunding.sol`, then update `CONTRACT_ADDRESS` and `src/abi.js` to match.
 4. Start locally: `npm start`
 5. Production build: `npm run build`. Optional: deploy static files with `npm run deploy` (GitHub Pages) after setting `homepage` in `package.json` if you need it.
-
-## Security notes before you push to GitHub
-
-* Keep API keys and tokens only in local `.env` files and confirm `.env` is listed in `.gitignore`.
-* Treat the hardcoded `CONTRACT_ADDRESS` as environment specific; replace it for your own deployment or read it from env in a fork if you prefer.
-
-## License
-
-This project originated from tutorial material (Figment learn path for a decentralized Kickstarter style dApp). Verify license and attribution requirements if you redistribute the tutorial text; the code you ship should follow the license you choose for your repository.
